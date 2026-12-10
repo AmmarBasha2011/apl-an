@@ -3,7 +3,7 @@
  "package": "an",
  "version": "1.0.0",
  "title": "مكتبة an للغة APL",
- "description": "مكتبة an للغة APL. كلمات عربية للغة APL تلف حزمة an.",
+ "description": "تحويل مشهد مكتوب إلى فيديو بأسماء عربية: تجهيز الأصول، وترتيب مفاتيح الرسم، وتصدير النتيجة.",
  "entry": "an_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
